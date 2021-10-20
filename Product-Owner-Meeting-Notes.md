@@ -17,7 +17,6 @@
 *can all our notes/design stuff/trello/etc be reached from one place?
 * > no, we need to fix that
 * formalize testing
-* > needs:
 * > testing process
 * > > evidence it was followed
 * > > > We can use time stamps to show when a test was assigned, done
