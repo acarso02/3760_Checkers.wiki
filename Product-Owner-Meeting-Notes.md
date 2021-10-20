@@ -34,7 +34,7 @@
 * > > Could be good as an optional setting (this should be a push goal)
 * > Verifying legal moves is necessary though
 
-* If we need to drop anything, drop the king piece capture thing
+* If we need to drop anything, drop the king piece thing
 
 * If you have a short implementable feature, that isn't tracked, does implementing break agile
 * > It depends, does it break other things? Or is the risk of breaking of it small?
