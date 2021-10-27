@@ -1,4 +1,4 @@
-### 10/6/21
+### 6/10/21
 * user stories are too broad
 * > break large components into smaller parts
 * > > eg movement into: select piece, check for legal moves, display moves
@@ -13,7 +13,7 @@
 * > > user story stuff
 * > PO: It should be done in a sane way, Git is a good option, use some kind of Kanban board
 
-### 10/13/21
+### 13/10/21
 *can all our notes/design stuff/trello/etc be reached from one place?
 * > no, we need to fix that
 * formalize testing
@@ -39,3 +39,18 @@
 * If you have a short implementable feature, that isn't tracked, does implementing break agile
 * > It depends, does it break other things? Or is the risk of breaking of it small?
 * > You need to track the changes no matter what
+
+###27/10/21
+* Link user stories with task
+* Add user stories to github and then make subtasks
+* > See if you can add user stories to project board and then divide into subtasks
+* > Add name of user stories and sub-tasks to project sprint items
+* Animation not necessary for milestone 2
+* Dont need pause menu for alpha (milestone 2)
+* Need to be able to move legally
+* Need to be able to jump
+* Add user story information into tasks descriptions
+* You can break being able to jump as a piece into two user stories
+> * As a user, I would like to be able to capture a piece
+> * As a user, I would like to be able to capture multiple pieces
+* Milestone 2 and 3 deadlines due friday night but you can have 48 hour grace period to submit. Same as milestone 1
