@@ -51,6 +51,6 @@
 * Need to be able to jump
 * Add user story information into tasks descriptions
 * You can break being able to jump as a piece into two user stories
-> * As a user, I would like to be able to capture a piece
-> * As a user, I would like to be able to capture multiple pieces
+* > > As a user, I would like to be able to capture a piece
+* > > As a user, I would like to be able to capture multiple pieces
 * Milestone 2 and 3 deadlines due friday night but you can have 48 hour grace period to submit. Same as milestone 1
