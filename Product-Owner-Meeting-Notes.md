@@ -40,7 +40,7 @@
 * > It depends, does it break other things? Or is the risk of breaking of it small?
 * > You need to track the changes no matter what
 
-###27/10/21
+### 27/10/21
 * Link user stories with task
 * Add user stories to github and then make subtasks
 * > See if you can add user stories to project board and then divide into subtasks
