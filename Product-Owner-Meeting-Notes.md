@@ -55,7 +55,7 @@
 * > As a user, I would like to be able to capture multiple pieces
 * Milestone 2 and 3 deadlines due friday night but you can have 48 hour grace period to submit. Same as milestone 1
 
-### 11/10/21
+### 10/11/21
 * Clean backlog
 * Goals should be
 * > First finish basic loop
