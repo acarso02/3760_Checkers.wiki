@@ -62,3 +62,17 @@
 * > Second do as much polish as possible
 * Do a test build sooner rather than later
 
+### 17/11/21
+* polish is not strongly graded, but matters
+* Integrate linter and document it
+* Having multiple scenes for test configurations will save time
+
+
+### 24/11/21
+* We are basically on track! To Review list is a little excessive but still
+* Keep tracking simple
+* Strongly need to test build
+* > Just did that and it ran well!
+* Stat tracking should have some default names or previous names for convenience
+
+
