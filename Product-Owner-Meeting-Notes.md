@@ -72,7 +72,7 @@
 * We are basically on track! To Review list is a little excessive but still
 * Keep tracking simple
 * Strongly need to test build
-* > Just did that and it ran well!
+* > Do this while doing our testing for user stories
 * Stat tracking should have some default names or previous names for convenience
 
 
